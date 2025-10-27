@@ -1,0 +1,30 @@
+.mydiv{
+	background-color: #C5D9E6;
+	text-align: center;
+}
+h1 {
+  	font-family: "Times New Roman", serif; 
+}
+ul {
+  	font-family: "Times New Roman", serif;
+}
+h4{
+	font-family: "Times New Roman", serif;
+}
+html {
+  	scroll-behavior: smooth;
+}
+.line{
+  	background-color: ##315872; 
+  	width: 100px;            
+ 	 margin: 20px auto;        
+}
+#experience{
+	font-family: "Times New Roman", serif;
+}
+#skills{
+	font-family: "Times New Roman", serif;
+}
+.custom-skill-table{
+	background-color: #426B8F;
+}
